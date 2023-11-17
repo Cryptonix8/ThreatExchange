@@ -11,8 +11,8 @@
         {% for name, dat in index.items() %}
         <tr>
             <th scope="row">{{name}}</th>
-            <th scope="row">{{dat['index_size']}}</th>
-            <td>
+            <td>{{dat['index_size']}}</td>
+            <td class="align-middle">
                 <div class="progress">
                     <div class="progress-bar {{dat['progress_style']}}" role="progressbar"
                         style="width: {{dat['progress_pct']}}%;" aria-valuenow="{{dat['progress_pct']}}"
